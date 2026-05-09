@@ -1,4 +1,4 @@
-# Aether Intelligence
+# Kraflo AI Interview Platflom
 
 Production-style AI interview preparation MVP built with Next.js, TypeScript, Gemini, and local free-usage gating.
 
