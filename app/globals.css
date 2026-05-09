@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+:root {
+  --background: #faf8ff;
+  --surface: #ffffff;
+  --surface-low: #f3f3fe;
+  --surface-mid: #ededf9;
+  --surface-high: #e1e2ed;
+  --text: #191b23;
+  --muted: #434655;
+  --outline: #c3c6d7;
+  --primary: #004ac6;
+  --primary-strong: #2563eb;
+  --secondary: #4b41e1;
+  --tertiary: #943700;
+  --danger: #ba1a1a;
+}
+
+[data-theme="dark"] {
+  --background: #0c1322;
+  --surface: #111827;
+  --surface-low: #141b2b;
+  --surface-mid: #191f2f;
+  --surface-high: #2e3545;
+  --text: #dce2f7;
+  --muted: #c2c6d6;
+  --outline: #424754;
+  --primary: #adc6ff;
+  --primary-strong: #4d8eff;
+  --secondary: #d0bcff;
+  --tertiary: #ddb7ff;
+  --danger: #ffb4ab;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at top left, color-mix(in srgb, var(--primary) 12%, transparent), transparent 32rem),
+    linear-gradient(180deg, var(--background), color-mix(in srgb, var(--background) 88%, #ffffff 12%));
+  color: var(--text);
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+.font-display {
+  font-family: "Hanken Grotesk", Inter, ui-sans-serif, system-ui, sans-serif;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+.card {
+  background: color-mix(in srgb, var(--surface) 86%, transparent);
+  border: 1px solid color-mix(in srgb, var(--outline) 55%, transparent);
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
+}
+
+[data-theme="dark"] .card {
+  background: rgba(17, 24, 39, 0.72);
+  border-color: rgba(255, 255, 255, 0.07);
+  box-shadow: inset 0 0 18px rgba(173, 198, 255, 0.04);
+  backdrop-filter: blur(18px);
+}
+
+.text-gradient {
+  background: linear-gradient(90deg, var(--primary), var(--secondary), var(--tertiary));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.focus-ring {
+  outline: none;
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--primary) 13%, transparent);
+  border-color: var(--primary);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
